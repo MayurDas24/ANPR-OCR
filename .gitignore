@@ -1,0 +1,87 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.venv*/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Runtime outputs
+outputs/
+runs/
+temp_npds_check/
+backups/
+
+# Local experiments
+*.pyc
+
+# Local backups
+README_backup_*.md
+requirements_backup_*.txt
+
+# Unreviewed datasets and legacy model package
+datasets/
+indian-plates-det-v1.ndjson
+plate-ocr-cct-v1-handover/
+
+# Local test image
+test_positive.jpg
+
+# Generated evaluation and diagnostic data
+results/
+reports/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Awiros OCR weights - pending redistribution permission
+models/ocr/awiros-anpr-ocr/model.safetensors
+
+# Awiros OCR assets not intended for public repository
+models/ocr/awiros-anpr-ocr/model.safetensors
+models/ocr/awiros-anpr-ocr/images/
+models/ocr/awiros-anpr-ocr/.cache/
+models/ocr/awiros-anpr-ocr/sample_results.json
+models/ocr/awiros-anpr-ocr/TechnicalReport.pdf
+
+# Legacy OCR models
+models/ocr/indoai-plate-ocr-cct-v1*
+
+# Unused detector versions
+models/detector/plates-n960-v1.*
+models/detector/indoai-plate-n960-v1.*
+
+# Generated Python files
+**/__pycache__/
+*.pyc
+
+# Private IndoAI detector weights - obtain separately
+models/detector/*.onnx
+models/detector/*.pt
+
+# Private OCR weights - obtain separately
+models/ocr/awiros-anpr-ocr/model.safetensors
+
+# Legacy OCR weights
+models/ocr/indoai-plate-ocr-cct-v1*
+
+# PaddleOCR source is retrieved separately at the pinned upstream commit
+models/ocr/awiros-anpr-ocr/PaddleOCR/
